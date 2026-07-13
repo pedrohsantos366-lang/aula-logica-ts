@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+<<<<<<< HEAD
+=======
+  background-color: #0a0a0a;
+>>>>>>> 6b94ed6deb70c703d6be64b8f917f4cdbf473beb
+}
+
+body {
+  font-family: system-ui, Arial, sans-serif;
+  margin: 0;
+<<<<<<< HEAD
+  background: #f4f4f4;
+  color: #222;
+=======
+  background: #2e2e2e;
+  color: #fff;
+>>>>>>> 6b94ed6deb70c703d6be64b8f917f4cdbf473beb
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+<<<<<<< HEAD
+  background: #fff;
+  border: 1px solid #ddd;
+=======
+  background: #2e2e2e;
+  border: 1px solid #2e2e2e;
+>>>>>>> 6b94ed6deb70c703d6be64b8f917f4cdbf473beb
+  border-radius: 8px;
+}
+
+h1 {
+  margin: 0 0 4px;
+<<<<<<< HEAD
+=======
+  background-color: #2e2e2e;
+>>>>>>> 6b94ed6deb70c703d6be64b8f917f4cdbf473beb
+}
+
+.subtitulo {
+  margin: 0 0 20px;
+<<<<<<< HEAD
+  color: #666;
+=======
+  color: #a0a0a0;
+>>>>>>> 6b94ed6deb70c703d6be64b8f917f4cdbf473beb
+}
+
+/* Botões / cards de navegação */
+.botoes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+<<<<<<< HEAD
+=======
+  background-color: #2e2e2e;
+>>>>>>> 6b94ed6deb70c703d6be64b8f917f4cdbf473beb
+}
+
+.botao {
+  display: block;
+  padding: 14px 16px;
+<<<<<<< HEAD
+  background: #1565c0;
+=======
+  background: #c9a84c;
+>>>>>>> 6b94ed6deb70c703d6be64b8f917f4cdbf473beb
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.botao:hover {
+<<<<<<< HEAD
+  background: #0d47a1;
+=======
+  background: #a0853c;
+>>>>>>> 6b94ed6deb70c703d6be64b8f917f4cdbf473beb
+}
+
+.voltar {
+  display: inline-block;
+  margin-top: 20px;
+<<<<<<< HEAD
+  color: #1565c0;
+=======
+  color: #c9a84c;
+>>>>>>> 6b94ed6deb70c703d6be64b8f917f4cdbf473beb
+  text-decoration: none;
+}
+
+.voltar:hover {
+  text-decoration: underline;
+}
+
+code {
+  background: #eee;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+<<<<<<< HEAD
+=======
+
+p{
+  background-color: #2e2e2e;
+}
+a{
+  background-color: #2e2e2e;
+}
+>>>>>>> 6b94ed6deb70c703d6be64b8f917f4cdbf473beb
